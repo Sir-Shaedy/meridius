@@ -1,0 +1,26 @@
+{
+  "authorization": "replace-with-protocol-multisig-signature",
+  "legal_note": "Defensive pause triggered by automated threat detection. Protocol owner authorized.",
+  "max_blocks": 3,
+  "outbid_multiplier": 1.5,
+  "schema_version": "1.0",
+  "threat": {
+    "contract_address": "0x000000000000000000000000000000000000bEEF",
+    "matches": [
+      "INK_EXPLOIT_001"
+    ],
+    "recommended_action": "PAUSE_PROTOCOL",
+    "risk_score": 95
+  },
+  "transactions": [
+    {
+      "data": "0x8456cb59",
+      "gas_limit": 150000,
+      "label": "pause_protocol",
+      "private_key_env": "VICTIM_PK",
+      "to": "0x0000000000000000000000000000000000000001",
+      "value": 0
+    }
+  ],
+  "triggered_at": 0
+}

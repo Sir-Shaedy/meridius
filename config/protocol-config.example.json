@@ -1,0 +1,29 @@
+{
+  "name": "Example Protocol",
+  "chain_id": 137,
+  "monitor": {
+    "addresses": [
+      "0x0000000000000000000000000000000000000001"
+    ],
+    "functions": [
+      "claimID()",
+      "withdraw(uint256)",
+      "claim(address,uint256)"
+    ]
+  },
+  "defense": {
+    "auto_pause": false,
+    "auto_sweep": false,
+    "auto_confirm_patterns": [],
+    "controller_address": "0x0000000000000000000000000000000000000001",
+    "pause_selector": "0x8456cb59",
+    "pause_gas_limit": 150000,
+    "sweep_destination": "",
+    "sweep_gas_limit": 80000,
+    "sweep_token": "",
+    "private_key_env": "VICTIM_PK",
+    "outbid_multiplier": 1.5,
+    "max_blocks": 3,
+    "authorization": ""
+  }
+}

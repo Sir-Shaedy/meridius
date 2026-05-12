@@ -1,0 +1,30 @@
+{
+  "name": "INK Finance Demo",
+  "chain_id": 137,
+  "monitor": {
+    "addresses": [],
+    "functions": [
+      "transfer(address,uint256)"
+    ],
+    "selectors": [
+      "0xcbdcb9ac"
+    ]
+  },
+  "defense": {
+    "auto_pause": true,
+    "auto_sweep": true,
+    "auto_confirm_patterns": [
+      "FLASHLOAN_EXPLOIT_CANDIDATE"
+    ],
+    "controller_address": "0x0000000000000000000000000000000000000001",
+    "pause_selector": "0x8456cb59",
+    "pause_gas_limit": 150000,
+    "sweep_destination": "0x000000000000000000000000000000000000dEaD",
+    "sweep_gas_limit": 80000,
+    "sweep_token": "0xc2132d05d31c914a87c6611c10748aeb04b58e8f",
+    "private_key_env": "VICTIM_PK",
+    "outbid_multiplier": 1.5,
+    "max_blocks": 3,
+    "authorization": "replace-with-protocol-multisig-signature"
+  }
+}
